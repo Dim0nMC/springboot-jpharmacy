@@ -4,8 +4,8 @@ import com.jpharmacy.validators.annotations.UniqueCategory;
 import com.jpharmacy.services.CategoryService;
 import org.springframework.beans.factory.annotation.Autowired;
 
-import javax.validation.ConstraintValidator;
-import javax.validation.ConstraintValidatorContext;
+import jakarta.validation.ConstraintValidator;
+import jakarta.validation.ConstraintValidatorContext;
 
 public class UniqueCategoryValidator implements ConstraintValidator<UniqueCategory, String> {
 

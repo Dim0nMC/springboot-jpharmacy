@@ -2,8 +2,8 @@ package com.jpharmacy.validators;
 
 import com.jpharmacy.validators.annotations.InvalidPhone;
 
-import javax.validation.ConstraintValidator;
-import javax.validation.ConstraintValidatorContext;
+import jakarta.validation.ConstraintValidator;
+import jakarta.validation.ConstraintValidatorContext;
 
 public class InvalidPhoneValidator implements ConstraintValidator<InvalidPhone, String> {
 

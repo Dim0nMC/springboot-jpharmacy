@@ -3,7 +3,7 @@ package com.jpharmacy.services;
 
 import com.jpharmacy.models.Cart;
 
-import javax.servlet.http.HttpSession;
+import jakarta.servlet.http.HttpSession;
 import java.util.List;
 
 public interface CartService {

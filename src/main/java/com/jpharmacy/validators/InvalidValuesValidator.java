@@ -2,8 +2,8 @@ package com.jpharmacy.validators;
 
 import com.jpharmacy.validators.annotations.InvalidValues;
 
-import javax.validation.ConstraintValidator;
-import javax.validation.ConstraintValidatorContext;
+import jakarta.validation.ConstraintValidator;
+import jakarta.validation.ConstraintValidatorContext;
 import java.util.Arrays;
 
 public class InvalidValuesValidator implements ConstraintValidator<InvalidValues, String> {
